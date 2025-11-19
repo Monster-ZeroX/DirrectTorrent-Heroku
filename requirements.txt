@@ -1,0 +1,17 @@
+# DirectTorrent Heroku Worker Dependencies
+
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Torrent support
+libtorrent>=2.0.9
+
+# Mega.nz support
+mega.py>=1.0.8
+
+# Google Drive support (optional - using rclone)
+# rclone should be installed separately as a binary
+
+# Utilities
+psutil>=5.9.0
